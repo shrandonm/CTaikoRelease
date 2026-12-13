@@ -1,18 +1,18 @@
 {
-  "version": "20",
+  "version": "21",
   "windows": {
-    "url": "https://github.com/shrandonm/CTaikoRelease/releases/download/ctaiko-v20/CTaiko-setup.exe",
-    "size": 2874656,
-    "sha256": "c41b82a87febf0a609131369b1966b11706657db92eecc7350ae05f55ebacf65"
+    "url": "https://github.com/shrandonm/CTaikoRelease/releases/download/ctaiko-v21/CTaiko-setup.exe",
+    "size": 2875049,
+    "sha256": "21e524319c8efa85635d93b86c95519afede8ad7c78d7cc644849d00d29061df"
   },
   "android": {
-    "url": "https://github.com/shrandonm/CTaikoRelease/releases/download/ctaiko-v20/CTaiko.apk",
-    "size": 2780864,
-    "sha256": "61ae7facff094bf5b967fdd17dedb45e9bfd1c5b1bccbe1cc666fce387862e5a"
+    "url": "https://github.com/shrandonm/CTaikoRelease/releases/download/ctaiko-v21/CTaiko.apk",
+    "size": 2780944,
+    "sha256": "5896c12b6c3b5b7ca84ac9498aac4d338d4556b1402608f81021f2e85387b0ad"
   },
   "macos": {
-    "url": "https://github.com/shrandonm/CTaikoRelease/releases/download/ctaiko-v20/CTaiko-mac.zip",
-    "size": 2474461,
-    "sha256": "f880c09621b08718fb0fd5c7b368cbeb7e81ea03c8db1145d24dcc025601b6e4"
+    "url": "https://github.com/shrandonm/CTaikoRelease/releases/download/ctaiko-v21/CTaiko-mac.zip",
+    "size": 2474536,
+    "sha256": "5cc9e5b5d544502f6ac2cf575d61eb7b1dec3f3d7c5c3cabae7884b96c585918"
   }
 }
